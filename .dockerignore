@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.log
+.env
+.git
+.gitignore
+README.md
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+

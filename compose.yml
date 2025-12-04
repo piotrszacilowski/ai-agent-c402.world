@@ -1,0 +1,12 @@
+services:
+  defi-agent:
+    build: .
+    container_name: defi-yield-agent
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - SETTLEMENT_PRIVATE_KEY=${SETTLEMENT_PRIVATE_KEY}
+    volumes:
+      - ./logs:/app/logs
+    restart: unless-stopped

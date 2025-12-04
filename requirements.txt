@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+requests
+openai==2.7.1
+python-dotenv
+loguru
+x402
+web3
+eth-account
+cdp
